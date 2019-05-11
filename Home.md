@@ -5,4 +5,4 @@ This BWAPI-AI/UDAI (User defined AI) is not designed to compete with another UDA
 
 > _**Note**_:
 * It works only with StarCraft v1.16.1 using ChaosLauncher.
-* When playing in ICCUP, you'll get the win points, but if one of the players is Computer, no win points & ICCUP server won't log the game.
+* When playing in ICCUP, the game is logged and you'll get the win/lose points, this won't happen if one of the players is Computer.
