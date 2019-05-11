@@ -1,1 +1,3 @@
-Welcome to the CoachAI wiki!
+======================
+# Coach AI has arrived !
+======================
