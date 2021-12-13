@@ -7,7 +7,3 @@ https://liquipedia.net/starcraft/Micro_Training_Maps#Multitask/Macro_training
 
 # BWAPI Revamped
 https://tl.net/forum/brood-war/531310-human-like-broodwar-ais-revamped
-
-# CPL6
-[Poll] CPL6 to operate only with CoachAIs ?
-http://www.strawpoll.me/19371422
